@@ -1,5 +1,19 @@
 const API_BASE = "https://api.jolpi.ca/ergast/f1";
 
+/**
+ * Jolpica requires every client to identify itself with an app name and a
+ * version. Node's fetch sends no user agent at all, and from a datacentre (a
+ * Vercel function, for instance) that is answered with a 403, so the header is
+ * set for every request.
+ */
+const USER_AGENT = "F1Dashboard/0.1 (Next.js formula 1 dashboard)";
+
+/**
+ * The API allows a handful of requests a second, shared by every visitor, so
+ * responses are held for a few minutes instead of being refetched per render.
+ */
+const REVALIDATE_SECONDS = 300;
+
 export const SEASON = 2026;
 
 export interface F1Driver {
@@ -155,7 +169,10 @@ interface ConstructorResponse {
 }
 
 async function fetchJson<T>(path: string): Promise<T> {
-  const res = await fetch(`${API_BASE}${path}`, { cache: "no-store" });
+  const res = await fetch(`${API_BASE}${path}`, {
+    headers: { "User-Agent": USER_AGENT },
+    next: { revalidate: REVALIDATE_SECONDS },
+  });
 
   if (!res.ok) {
     throw new Error(`Failed to fetch ${path} (${res.status})`);
