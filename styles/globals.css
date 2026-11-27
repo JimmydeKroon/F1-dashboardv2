@@ -48,6 +48,8 @@
     --teamcolor-haas: rgba(174, 174, 174, 0.8);
     --teamcolor-williams: rgba(3, 31, 184, 0.8);
     --teamcolor-sauber: rgba(4, 192, 14, 0.8);
+    --teamcolor-audi: rgba(187, 15, 31, 0.85);
+    --teamcolor-cadillac: rgba(12, 38, 82, 0.9);
   }
 
   .light {

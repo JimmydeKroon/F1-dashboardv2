@@ -1,6 +1,6 @@
 import "@/styles/globals.css";
 import { Nunito } from "next/font/google";
-import { Metadata, Viewport } from "next";
+import { Metadata } from "next";
 import clsx from "clsx";
 
 import { Providers } from "./providers";
@@ -8,7 +8,6 @@ import { Providers } from "./providers";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/app-sidebar";
 import { siteConfig } from "@/config/site";
-import { fontSans } from "@/config/fonts";
 import TopNavbar from "@/components/ui/navbar";
 
 export const metadata: Metadata = {
@@ -39,7 +38,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html className={nunito.className} suppressHydrationWarning lang="en">
+    <html suppressHydrationWarning className={nunito.className} lang="en">
       <head />
       <body className={clsx("min-h-screen bg-background antialiased")}>
         <TopNavbar />

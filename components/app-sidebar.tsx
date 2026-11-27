@@ -1,6 +1,14 @@
 "use client";
 
-import { Radio, ListOrdered, Trophy, User, Users, Home } from "lucide-react";
+import {
+  Radio,
+  ListOrdered,
+  Trophy,
+  User,
+  Users,
+  Home,
+  Newspaper,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -18,7 +26,6 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-  SidebarFooter,
 } from "@/components/ui/sidebar";
 
 // Menu items.
@@ -35,20 +42,25 @@ const submenu1 = [
   },
   {
     title: "Teams",
-    url: "#",
+    url: "/teams",
     icon: Users,
+  },
+  {
+    title: "News",
+    url: "/news",
+    icon: Newspaper,
   },
 ];
 
 const submenu2 = [
   {
     title: "Drivers",
-    url: "#",
+    url: "/standings/drivers",
     icon: Trophy,
   },
   {
     title: "Constructors",
-    url: "#",
+    url: "/standings/constructors",
     icon: ListOrdered,
   },
 ];
@@ -109,7 +121,10 @@ export function AppSidebar() {
             <SidebarMenu>
               {submenu2.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild>
+                  <SidebarMenuButton
+                    asChild
+                    className={pathname === item.url ? "text-brand-main" : ""}
+                  >
                     <Link href={item.url}>
                       <item.icon />
                       <span>{item.title}</span>

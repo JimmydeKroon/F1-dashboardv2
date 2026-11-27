@@ -1,6 +1,8 @@
 import { Switch } from "@heroui/switch";
 
-export const MoonIcon = (props) => {
+type IconProps = React.ComponentProps<"svg">;
+
+export const MoonIcon = (props: IconProps) => {
   return (
     <svg
       aria-hidden="true"
@@ -19,7 +21,7 @@ export const MoonIcon = (props) => {
   );
 };
 
-export const SunIcon = (props) => {
+export const SunIcon = (props: IconProps) => {
   return (
     <svg
       aria-hidden="true"

@@ -1,42 +1,48 @@
-export const driverImages: { [key: string]: string } = {
+/**
+ * 2026 driver headshots, keyed by the Ergast driverId.
+ */
+export const driverImages: { [driverId: string]: string } = {
   // Alpine
-  colapinto: "/img/driverheadshots/2025alpinefracol01right.avif",
-  gasly: "/img/driverheadshots/2025alpinepiegas01right.avif",
-  doohan: "/img/driverheadshots/2025alpinejacdoo01right.avif",
+  colapinto: "/img/driverheadshots/2026alpinefracol01right.avif",
+  gasly: "/img/driverheadshots/2026alpinepiegas01right.avif",
 
   // Aston Martin
-  alonso: "/img/driverheadshots/2025astonmartinferalo01right.avif",
-  stroll: "/img/driverheadshots/2025astonmartinlanstr01right.avif",
+  alonso: "/img/driverheadshots/2026astonmartinferalo01right.avif",
+  stroll: "/img/driverheadshots/2026astonmartinlanstr01right.avif",
+
+  // Audi
+  bortoleto: "/img/driverheadshots/2026audigabbor01right.avif",
+  hulkenberg: "/img/driverheadshots/2026audinichul01right.avif",
+
+  // Cadillac
+  perez: "/img/driverheadshots/2026cadillacserper01right.avif",
+  bottas: "/img/driverheadshots/2026cadillacvalbot01right.avif",
 
   // Ferrari
-  leclerc: "/img/driverheadshots/2025ferrarichalec01right.avif",
-  hamilton: "/img/driverheadshots/2025ferrarilewham01right.avif",
+  leclerc: "/img/driverheadshots/2026ferrarichalec01right.avif",
+  hamilton: "/img/driverheadshots/2026ferrarilewham01right.avif",
 
   // Haas
-  ocon: "/img/driverheadshots/2025haasestoco01right.avif",
-  bearman: "/img/driverheadshots/2025haasolibea01right.avif",
-
-  // Kick Sauber
-  bortoleto: "/img/driverheadshots/2025kicksaubergabbor01right.avif",
-  hülkenberg: "/img/driverheadshots/2025kicksaubernichul01right.avif",
+  ocon: "/img/driverheadshots/2026haasf1teamestoco01right.avif",
+  bearman: "/img/driverheadshots/2026haasf1teamolibea01right.avif",
 
   // McLaren
-  norris: "/img/driverheadshots/2025mclarennorris01right.avif",
-  piastri: "/img/driverheadshots/2025mclarenpiastri01right.avif",
+  norris: "/img/driverheadshots/2026mclarenlannor01right.avif",
+  piastri: "/img/driverheadshots/2026mclarenoscpia01right.avif",
 
   // Mercedes
-  antonelli: "/img/driverheadshots/2025mercedesandant01right.avif",
-  russell: "/img/driverheadshots/2025mercedesgeorus01right.avif",
+  antonelli: "/img/driverheadshots/2026mercedesandant01right.avif",
+  russell: "/img/driverheadshots/2026mercedesgeorus01right.avif",
 
   // Racing Bulls
-  hadjar: "/img/driverheadshots/2025racingbullsisahad01right.avif",
-  lawson: "/img/driverheadshots/2025racingbullslialaw01right.avif",
+  arvid_lindblad: "/img/driverheadshots/2026racingbullsarvlin01right.avif",
+  lawson: "/img/driverheadshots/2026racingbullslialaw01right.avif",
 
   // Red Bull Racing
-  verstappen: "/img/driverheadshots/2025redbullracingmaxver01right.avif",
-  tsunoda: "/img/driverheadshots/2025redbullracingyuktsu01right.avif",
+  hadjar: "/img/driverheadshots/2026redbullracingisahad01right.avif",
+  max_verstappen: "/img/driverheadshots/2026redbullracingmaxver01right.avif",
 
   // Williams
-  albon: "/img/driverheadshots/2025williamsalealb01right.avif",
-  sainz: "/img/driverheadshots/2025williamscarsai01right.avif",
+  albon: "/img/driverheadshots/2026williamsalealb01right.avif",
+  sainz: "/img/driverheadshots/2026williamscarsai01right.avif",
 };

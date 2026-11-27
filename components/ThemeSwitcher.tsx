@@ -1,11 +1,12 @@
 "use client";
 
 import { Switch } from "@heroui/switch";
-
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
-export const MoonIcon = (props) => {
+type IconProps = React.ComponentProps<"svg">;
+
+export const MoonIcon = (props: IconProps) => {
   return (
     <svg
       aria-hidden="true"
@@ -24,7 +25,7 @@ export const MoonIcon = (props) => {
   );
 };
 
-export const SunIcon = (props) => {
+export const SunIcon = (props: IconProps) => {
   return (
     <svg
       aria-hidden="true"
@@ -45,7 +46,7 @@ export const SunIcon = (props) => {
 
 export function ThemeSwitcher() {
   const [mounted, setMounted] = useState(false);
-  const { theme, setTheme } = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
 
   useEffect(() => {
     setMounted(true);
@@ -55,13 +56,16 @@ export function ThemeSwitcher() {
 
   return (
     <Switch
+      aria-label="Toggle dark mode"
       className="ml-auto mr-auto mt-24"
       color="success"
-      defaultSelected={false}
       endContent={<MoonIcon />}
+      isSelected={resolvedTheme === "dark"}
       size="md"
       startContent={<SunIcon />}
-      onChange={() => (theme === "dark" ? setTheme("light") : setTheme("dark"))}
+      // `onChange` on this component is the DOM change event, so the boolean
+      // value has to come from `onValueChange` instead.
+      onValueChange={(isSelected) => setTheme(isSelected ? "dark" : "light")}
     />
   );
 }

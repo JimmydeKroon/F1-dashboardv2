@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, PanelRightOpen } from "lucide-react";
+import { Bell } from "lucide-react";
 import {
   Navbar,
   //   NavbarBrand,
